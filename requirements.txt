@@ -1,0 +1,9 @@
+flask
+yfinance
+feedparser
+numpy
+tensorflow
+torch
+transformers
+pandas
+requests
